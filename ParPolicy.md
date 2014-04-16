@@ -6,6 +6,10 @@ We categorize algorithms according to their ease of parallelization. We will sta
 
 ## Parallel helper functions
 
+### Overview
+
+We try to decouple as much as possible the interface of the algorithms and the actual distribution of work. The parallelism is exposed though a set of helper functions. These functions are for now implemented as a very simple dispatcher which divides a range to sub-ranges and spawns a thread for each sub-range. This is obviously far from optimal (recursive algos are basically fork bombs...), but that will do for now. Once we want to implement a thread pool or something more advanced, we only need to modify those functions, not each algorithm.
+
 ### Diffract
 
 Diffract is an operator for embarrassingly parallel algorithms. It splits a range into chunks, then spawn a thread per chunk and executes a function on the sub-ranges.
@@ -23,7 +27,7 @@ Diffract `algorithms`:
 
 ### Diffract Gather
 
-Diffract-Gather applies a function to a divided range, same as Diffract. However the function returns a value for each sub-ranges, which it then combined to a unique value using a collapse function. When an algorithm takes a binary function as one of its arguments, it is also used as a collapse function.
+Diffract-Gather applies a function to a divided range, same as Diffract. However the function returns a value for each sub-ranges, which it then combined to a unique value using a collapse function. When an algorithm takes a binary function as one of its arguments, the same binary function is also used as a collapse function.
 
 Diffract-Gather `algorithms` (and their default `collapse function`)
 
