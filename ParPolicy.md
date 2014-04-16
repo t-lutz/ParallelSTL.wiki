@@ -32,7 +32,7 @@ Diffract-Gather applies a function to a divided range, same as Diffract. However
 Diffract-Gather `algorithms` (and their default `collapse function`):
 
 * `std::all_of` (`std::bit_and<bool>`)
-* `std::any_of` (`std::bit_or<bool>`)
+* `std::any_of`* (`std::bit_or<bool>`)
 * `std::count` (`std::plus<typename iterator_traits<InputIterator>::difference_type>`)
 * `std::count_if` (`std::plus<typename iterator_traits<InputIterator>::difference_type>()`)
 * `std::find`* (`std::min<InputIterator>`)
@@ -42,7 +42,7 @@ Diffract-Gather `algorithms` (and their default `collapse function`):
 * `std::is_heap_until` (`std::bit_and<bool>`)
 * `std::max_element` (`std::max<ForwardIterator>`)
 * `std::min_element` (`std::min<ForwardIterator>`)
-* `std::none_of` (`std::bit_and<bool>`)
+* `std::none_of`* (`std::bit_and<bool>`)
 * `std::reduce` (`std::plus<T>`)
 
 _\* Note: these algorithms have the same asymptotic complexity as their sequential counterparts but the parallel version is likely to perform more work overall._
