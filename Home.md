@@ -13,8 +13,6 @@ The sequential policy has already been implemented, with the exception of the ne
 Current code coverage of the testing suite:
 
 ```
-#!c++
-
 44% tests passed, 78 tests failed out of 140
 [===========================================>---------------------------------------------------------] - 44%
 ```
