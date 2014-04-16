@@ -12,4 +12,11 @@ Diffract is an operator for embarrassingly parallel algorithms. It splits a rang
 
 Diffract algorithms:
 
-* for_each
+* std::for_each
+* std::for_each_n
+* std::fill
+* std::fill_n
+* std::generate
+* std::generate_n
+* std::replace
+* std::replace_if
