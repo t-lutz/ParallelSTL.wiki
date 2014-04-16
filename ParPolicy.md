@@ -57,7 +57,7 @@ Diffract-Gather `algorithms` (and their default `weave function`):
 
 ### Diffract Gather Weave
 
-Diffract-Gather-Weave is a combination of Diffract-Gather and Diffract-Weave. The ordering is diffract, gather then weave. If the type of the collapse function and the weave functions are the same, the result of the weave is combined to the output of the collapse function.
+Diffract-Gather-Weave is a combination of Diffract-Gather and Diffract-Weave. The ordering is diffract, gather then weave. If the output type of the collapse function and the weave functions are the same, the result of the weave is combined to the output of the collapse function.
 
 Diffract-Gather `algorithms` (and their default `collapse function`, `weave function`):
 
