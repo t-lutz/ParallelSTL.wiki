@@ -22,7 +22,9 @@ Current code coverage of the testing suite:
 ```
 
 
+## std::experimental::parallel::par implementation
 
+Implementation of the parallel policy is detailed [here](ParPolicy).
 
 
 ## Algorithms Documentation
