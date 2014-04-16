@@ -57,5 +57,5 @@ Diffract-Gather-Weave is a combination of Diffract-Gather and Diffract-Weave. Th
 
 Diffract-Gather `algorithms` (and their default `collapse function`, `weave function`):
 
-* `std::is_sorted` (`std::less<typename iterator_traits<InputIterator>::value_type>`)
-* `std::is_sorted_until` (`std::less<typename iterator_traits<InputIterator>::value_type>`)
+* `std::is_sorted` (`std::bit_and<bool>`, `std::less<typename iterator_traits<InputIterator>::value_type>`)
+* `std::is_sorted_until` (`std::bit_and<bool>`, `std::less<typename iterator_traits<InputIterator>::value_type>`)
