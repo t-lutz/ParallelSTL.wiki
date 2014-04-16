@@ -20,3 +20,12 @@ Diffract algorithms:
 * std::generate_n
 * std::replace
 * std::replace_if
+
+### Diffract Gather
+
+Diffract-Gather applies a function to a divided range, same as Diffract. However the function returns a value for each sub-ranges, which it then combined to a unique value using a collapse function.
+
+Diffract-Gather algorithms (and their collapse function)
+
+* std::all_of (std::bit_and<bool>)
+* std::any_of (std::bit_or<bool>)
