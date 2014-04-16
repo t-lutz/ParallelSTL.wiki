@@ -51,9 +51,11 @@ Diffract-Weave divides a range into sub-ranges, apply a function on each sub-ran
 
 Diffract-Gather `algorithms` (and their default `weave function`):
 
-* `std::is_sorted` (`std::less<typename iterator_traits<InputIterator>::value_type>`)
-* `std::is_sorted_until` (`std::less<typename iterator_traits<InputIterator>::value_type>`)
-
 ### Diffract Gather Weave
 
 Diffract-Gather-Weave is a combination of Diffract-Gather and Diffract-Weave. The ordering is diffract, gather then weave. If the type of the collapse function and the weave functions are the same, the result of the weave is combined to the output of the collapse function.
+
+Diffract-Gather `algorithms` (and their default `collapse function`, `weave function`):
+
+* `std::is_sorted` (`std::less<typename iterator_traits<InputIterator>::value_type>`)
+* `std::is_sorted_until` (`std::less<typename iterator_traits<InputIterator>::value_type>`)
