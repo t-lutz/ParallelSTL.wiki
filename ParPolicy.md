@@ -10,22 +10,22 @@ We categorize algorithms according to their ease of parallelization. We will sta
 
 Diffract is an operator for embarrassingly parallel algorithms. It splits a range into chunks, then spawn a thread per chunk and executes a function on the sub-ranges.
 
-Diffract algorithms:
+Diffract `algorithms`:
 
-* std::for_each
-* std::for_each_n
-* std::fill
-* std::fill_n
-* std::generate
-* std::generate_n
-* std::replace
-* std::replace_if
+* `std::for_each`
+* `std::for_each_n`
+* `std::fill`
+* `std::fill_n`
+* `std::generate`
+* `std::generate_n`
+* `std::replace`
+* `std::replace_if`
 
 ### Diffract Gather
 
 Diffract-Gather applies a function to a divided range, same as Diffract. However the function returns a value for each sub-ranges, which it then combined to a unique value using a collapse function.
 
-Diffract-Gather algorithms (and their collapse function)
+Diffract-Gather `algorithms` (and their `collapse function`)
 
-* std::all_of (std::bit_and<bool>)
-* std::any_of (std::bit_or<bool>)
+* `std::all_of` (`std::bit_and<bool>`)
+* `std::any_of` (`std::bit_or<bool>`)
