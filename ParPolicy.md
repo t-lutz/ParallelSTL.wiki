@@ -38,3 +38,7 @@ Diffract-Gather `algorithms` (and their `collapse function`)
 * `std::min_element` (`std::min<ForwardIterator>`)
 * `std::none_of` (`std::bit_and<bool>`)
 * `std::reduce` (`std::plus<T>`/`BinaryOperation`)
+
+### Diffract Weave
+
+### Diffract Gather Weave
