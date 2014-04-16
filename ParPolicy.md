@@ -23,9 +23,9 @@ Diffract `algorithms`:
 
 ### Diffract Gather
 
-Diffract-Gather applies a function to a divided range, same as Diffract. However the function returns a value for each sub-ranges, which it then combined to a unique value using a collapse function.
+Diffract-Gather applies a function to a divided range, same as Diffract. However the function returns a value for each sub-ranges, which it then combined to a unique value using a collapse function. When an algorithm takes a binary function as one of its arguments, it is also used as a collapse function.
 
-Diffract-Gather `algorithms` (and their `collapse function`)
+Diffract-Gather `algorithms` (and their default `collapse function`)
 
 * `std::all_of` (`std::bit_and<bool>`)
 * `std::any_of` (`std::bit_or<bool>`)
@@ -37,7 +37,7 @@ Diffract-Gather `algorithms` (and their `collapse function`)
 * `std::max_element` (`std::max<ForwardIterator>`)
 * `std::min_element` (`std::min<ForwardIterator>`)
 * `std::none_of` (`std::bit_and<bool>`)
-* `std::reduce` (`std::plus<T>`/`BinaryOperation`)
+* `std::reduce` (`std::plus<T>`)
 
 ### Diffract Weave
 
