@@ -12,7 +12,7 @@ We try to decouple as much as possible the interface of the algorithms and the a
 
 ### Diffract
 
-Diffract is an operator for embarrassingly parallel algorithms. It splits a range into chunks, then spawn a thread per chunk and executes a function on the sub-ranges.
+Diffract is an operator for embarrassingly parallel algorithms without any output. It splits a range into chunks, then spawn a thread per chunk and executes a function on each element of the sub-ranges.
 
 Diffract `algorithms`:
 
