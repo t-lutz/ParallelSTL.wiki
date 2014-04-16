@@ -49,7 +49,7 @@ _\* Note: these algorithms have the same asymptotic complexity as their sequenti
 
 ### Diffract Weave
 
-Diffract-Weave divides a range into sub-ranges, applies a function on each sub-ranges and then applies a binary (weave) function between the boundaries of each sub-range.
+Diffract-Weave divides a range into sub-ranges, applies a function on each sub-ranges and then applies a binary (weave) function between the boundaries of each sub-range. The weaving is not guaranteed to be sequential folding, so the weave function must be associative and commutative.
 
 Diffract-Gather `algorithms` (and their default `weave function`):
 
