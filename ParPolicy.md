@@ -38,6 +38,8 @@ Diffract-Gather `algorithms` (and their default `collapse function`):
 * `std::find` (`std::min<InputIterator>`)
 * `std::find_if` (`std::min<InputIterator>`)
 * `std::find_if_not` (`std::min<InputIterator>`)
+* `std::is_heap` (`std::bit_and<bool>`)
+* `std::is_heap_until` (`std::bit_and<bool>`)
 * `std::max_element` (`std::max<ForwardIterator>`)
 * `std::min_element` (`std::min<ForwardIterator>`)
 * `std::none_of` (`std::bit_and<bool>`)
