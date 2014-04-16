@@ -1,3 +1,7 @@
+# Note
+
+The wiki is migrated from the old [Bitbucket](https://bitbucket.org/tlutz/n3554-aka-n3850-n3960-implementation) repository. The Wiki notation is not the same, hence the documentation pages are not displayed properly. You can check out the documentation on Bitbucket until the wiki is fully migrated.
+
 # n3554 Implementation
 
 Implementation of the n3554 proposal using standard thread implementation.
