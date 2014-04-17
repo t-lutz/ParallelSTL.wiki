@@ -53,7 +53,7 @@ _\* Note: these algorithms have the same asymptotic complexity as their sequenti
 
 Diffract-Weave divides a range into sub-ranges, applies a function on each sub-ranges and then applies a binary (weave) function between the boundaries of each sub-range. The weaving is not guaranteed to be sequential folding, so the weave function must be associative and commutative.
 
-Diffract-Gather `algorithms` (and their default `weave function`):
+Diffract-Weave `algorithms` (and their default `weave function`):
 
 * `std::sort` (`std::inplace_merge<RandomAccessIterator>`)
 
@@ -61,7 +61,7 @@ Diffract-Gather `algorithms` (and their default `weave function`):
 
 Diffract-Gather-Weave is a combination of Diffract-Gather and Diffract-Weave. The ordering is diffract, gather then weave. If the output type of the collapse function and the weave functions are the same, the result of the weave is combined to the output of the collapse function.
 
-Diffract-Gather `algorithms` (and their default `collapse function`, `weave function`):
+Diffract-Gather-Weave `algorithms` (and their default `collapse function`, `weave function`):
 
 * `std::is_sorted` (`std::bit_and<bool>`, `std::less<typename iterator_traits<InputIterator>::value_type>`)
 * `std::is_sorted_until` (`std::bit_and<bool>`, `std::less<typename iterator_traits<InputIterator>::value_type>`)
