@@ -10,6 +10,8 @@ We categorize algorithms according to their ease of parallelization. We will sta
 
 We try to decouple as much as possible the interface of the algorithms and the actual distribution of work. The parallelism is exposed though a set of helper functions. These functions are for now implemented as a very simple dispatcher which divides a range to sub-ranges and spawns a thread for each sub-range. This is obviously far from optimal (recursive algos are basically fork bombs...), but that will do for now. Once we want to implement a thread pool or something more advanced, we only need to modify those functions, not each algorithm.
 
+These functions are located in [`diffract.h`](https://github.com/t-lutz/ParallelSTL/blob/master/include/experimental/bits/parallel/algos/par/diffract.h).
+
 ### Diffract
 
 Diffract is an operator for embarrassingly parallel algorithms without any output. It splits a range into chunks, then spawn a thread per chunk and executes a function on each element of the sub-ranges.
