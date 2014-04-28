@@ -55,7 +55,8 @@ Diffract-Weave divides a range into sub-ranges, applies a function on each sub-r
 
 Diffract-Weave `algorithms` (and their default `weave function`):
 
-* `std::sort` (`std::inplace_merge<RandomAccessIterator>`)
+* `std::sort` (`std::merge<RandomAccessIterator>`)
+* `std::inplace_sort` (`std::inplace_merge<RandomAccessIterator>`)
 
 ### Diffract Gather Weave
 
