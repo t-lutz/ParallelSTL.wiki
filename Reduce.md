@@ -16,7 +16,7 @@ template<class ExecutionPolicy, class InputIterator>
 typename iterator_traits<InputIterator>::value_type
 reduce(ExecutionPolicy &&exec, InputIterator first, InputIterator last);
 ```
-Computes the sum of T{0} and the elements in the range [first,last) using the `operator+`.
+Computes the sum of T{} and the elements in the range [first,last) using the `operator+`.
 ***
 
 ```
