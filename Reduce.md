@@ -58,7 +58,7 @@ Computes the reduction of init and the elements in the range [first,last) using 
 | **binary_op** | the reduction operator.
 
 ## Return value
-The result of the sum of T(0) or init and the elements in the range [first,last).
+The result of the sum of T{} or init and the elements in the range [first,last).
 Sums of elements are evaluated with `operator+` or binary_op.
 The order of operands of the sum is unspecified.
 
